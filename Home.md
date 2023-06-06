@@ -7,3 +7,4 @@ SASK_CHAT beta0.2 将每个模块结合变为接受和发送合为一体的客�
 以上就是目前的安排!!!
 当然你也可以关注我的csdn博客 blog.csdn.net Tzsnb
 你也可以关注我的B站账号 TZSnb bilibili.com
+![baaaf420abb173dac46a466b5115e3ce](https://github.com/tiannb/SASK_CHAT/assets/125873536/0008539f-da7b-4e4f-94cb-7e650a7e974b)
